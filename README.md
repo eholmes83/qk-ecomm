@@ -1,4 +1,4 @@
-# sb-ecomm
+# qk-ecomm
 
 A Quarkus-based REST API for e-commerce **category management**. It provides full CRUD operations for product categories backed by an H2 in-memory database via Hibernate ORM (Panache), with JSON serialization through Jackson.
 
@@ -6,7 +6,7 @@ A Quarkus-based REST API for e-commerce **category management**. It provides ful
 
 ## What This App Does
 
-`sb-ecomm` exposes a set of REST endpoints to create, read, update, and delete product categories. It is a stateless JSON API designed to run as a standalone microservice.
+`qk-ecomm` exposes a set of REST endpoints to create, read, update, and delete product categories. It is a stateless JSON API designed to run as a standalone microservice.
 
 ### API Endpoints
 
@@ -113,7 +113,7 @@ Or, without GraalVM installed locally, build in a container:
 ./mvnw package -Dnative -Dquarkus.native.container-build=true
 ```
 
-Run the native binary with: `./target/sb-ecomm-1.0-SNAPSHOT-runner`
+Run the native binary with: `./target/qk-ecomm-1.0-SNAPSHOT-runner`
 
 See the [Quarkus Maven Tooling guide](https://quarkus.io/guides/maven-tooling) for more details.
 

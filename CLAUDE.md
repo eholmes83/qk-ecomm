@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 ## Project Overview
-`sb-ecomm` is a Quarkus-based REST API for category management in an e-commerce context.
+`qk-ecomm` is a Quarkus-based REST API for category management in an e-commerce context.
 
 It currently provides:
 - A simple hello endpoint for smoke testing.
